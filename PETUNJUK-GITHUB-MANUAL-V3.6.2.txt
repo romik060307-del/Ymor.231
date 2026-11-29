@@ -1,0 +1,16 @@
+YMOR V3.6.2 – CARA UPDATE MANUAL
+
+1. Download dan ekstrak YMOR-GITHUB-MANUAL-V3.6.2-FIX.zip di komputer.
+2. Buka repository GitHub YMOR.
+3. Hapus file Ymor-Android-Project.zip versi sebelumnya dari root repository, lalu Commit.
+4. Upload file Ymor-Android-Project.zip dari folder hasil ekstrak V3.6.2 ke root repository, lalu Commit.
+5. Pertahankan .github/workflows/build-apk.yml yang sudah ada. Tidak perlu membuat ulang folder workflow jika sudah benar.
+6. Buka Actions dan jalankan Build Ymor APK (atau tunggu workflow push berjalan).
+7. Bila selesai sukses, unduh artifact Ymor-Android-APK.
+
+PERHATIAN:
+- Jangan upload ZIP paket luar sebagai source ZIP.
+- Jangan menyimpan source ZIP versi lama dan baru bersamaan di root repository.
+- File workflow dari paket ini ada di build-apk.yml; jika workflow lama sudah benar, tidak perlu diganti.
+
+Perubahan V3.6.2 memperbaiki tombol keluar untuk SEMUA chip suasana/filter, bukan hanya Senang.
